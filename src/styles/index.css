@@ -1,0 +1,16 @@
+@import './fonts.module.css';
+@import "tailwindcss";
+@config "../../tailwind.config.ts";
+@import './bg.module.css';
+@import './scroller.module.css';
+@import './animation.module.css';
+@import './input.module.css';
+
+body {
+    overflow-x: hidden;
+    background-color: white;
+}
+
+.dark body {
+    background-color: #000000;
+}

@@ -1,0 +1,40 @@
+@layer components {
+
+    /* Chrome, Safari, Edge */
+    input:-webkit-autofill,
+    input:-webkit-autofill:hover,
+    input:-webkit-autofill:focus,
+    input:-webkit-autofill:active {
+        -webkit-box-shadow: 0 0 0px 1000px transparent inset !important;
+        -webkit-text-fill-color: #5D5D5D !important;
+        transition: background-color 5000s ease-in-out 0s;
+    }
+    
+    /* Firefox */
+    input:-moz-autofill {
+        box-shadow: 0 0 0px 1000px transparent inset !important;
+        -moz-text-fill-color: #5D5D5D !important;
+    }
+
+    /* Chrome, Safari, Edge - only inside RenderMetadata */
+    .render-metadata input:-webkit-autofill,
+    .render-metadata input:-webkit-autofill:hover,
+    .render-metadata input:-webkit-autofill:focus,
+    .render-metadata input:-webkit-autofill:active {
+        -webkit-box-shadow: 0 0 0px 1000px transparent inset !important;
+        -webkit-text-fill-color: #5D5D5D !important;
+        transition: background-color 5000s ease-in-out 0s;
+    }
+
+    /* Firefox */
+    .render-metadata input:-moz-autofill {
+        box-shadow: 0 0 0px 1000px transparent inset !important;
+        -moz-text-fill-color: #5D5D5D !important;
+    }
+
+    /* Optional: autofill focus color */
+    .render-metadata input:-webkit-autofill:focus {
+        -webkit-text-fill-color: #66B4CC !important;
+        border-color: #66B4CC !important;
+    }
+}

@@ -1,0 +1,91 @@
+@layer components {
+    .bg-glass {
+        opacity: 1;
+        border: 1px solid rgba(255, 255, 255, 0.08);
+        background: rgba(197, 164, 164, 0.05);
+        backdrop-filter: blur(20px) saturate(180%);
+        -webkit-backdrop-filter: blur(20px) saturate(180%);
+        box-shadow: 0 4px 30px rgba(0, 0, 0, 0.3), inset 0 1px 0 rgba(255, 255, 255, 0.05);
+    }
+
+    .bg-glass-second {
+        border: 1px solid rgba(255, 255, 255, 0.14);
+        background:
+            linear-gradient(180deg,
+                rgba(102, 180, 204, 0.045),
+                rgba(102, 180, 204, 0.018));
+        backdrop-filter: blur(30px) saturate(85%) hue-rotate(-2deg);
+        -webkit-backdrop-filter: blur(30px) saturate(85%) hue-rotate(-2deg);
+        box-shadow:
+            0 2px 10px rgba(0, 0, 0, 0.06),
+            inset 0 1px 0 rgba(255, 255, 255, 0.08);
+    }
+
+    .bg-gradient-linear {
+        background: linear-gradient(90deg,
+                rgba(5, 81, 119, 0.45) 0%,
+                rgba(9, 150, 221, 0.12) 50%,
+                rgba(9, 150, 221, 0.02) 100%);
+    }
+
+    .bg-gradient-linear-reverse {
+        background: linear-gradient(90deg,
+                rgba(9, 150, 221, 0.02) 0%,
+                rgba(9, 150, 221, 0.12) 50%,
+                rgba(5, 81, 119, 0.45) 100%);
+    }
+
+    .gradient-btn-wrapper {
+        border-radius: 5px;
+        background: linear-gradient(223.42deg, #66B4CC -0.41%, rgba(23, 23, 23, 0.2) 49.07%, #055177 98.55%);
+        display: inline-block;
+        transition: transform 0.2s ease, box-shadow 0.2s ease;
+    }
+
+    .gradient-btn-wrapper:hover {
+        transform: translateY(-2px);
+        box-shadow: 0 4px 12px rgba(102, 180, 204, 0.5);
+    }
+
+    .gradient-btn {
+        border-radius: 5px;
+        border: 1px solid transparent;
+        background: linear-gradient(223.42deg, #66B4CC -0.41%, rgba(23, 23, 23, 0.2) 49.07%, #055177 98.55%);
+        display: flex;
+        align-items: center;
+        justify-content: center;
+        cursor: pointer;
+        transition: background 0.2s ease;
+    }
+
+    .gradient-btn:hover {
+        background: linear-gradient(223.42deg, #66B4CC 0%, #055177 100%);
+    }
+
+    .hover-white-effect {
+        position: relative;
+        overflow: hidden;
+    }
+
+    .hover-white-effect::after {
+        content: "";
+        position: absolute;
+        top: -25%;
+        left: -25%;
+        width: 150%;
+        height: 150%;
+        background: linear-gradient(120deg, rgba(255, 255, 255, 0.12) 0%, rgba(255, 255, 255, 0.12) 50%, rgba(255, 255, 255, 0.12) 100%);
+        border-radius: inherit;
+        pointer-events: none;
+        opacity: 0;
+        transition: opacity 0.3s ease-in-out;
+    }
+
+    .hover-white-effect:hover::after {
+        opacity: 0.6;
+    }
+
+    .autofill-focus:-webkit-autofill {
+        @apply text-[#66B4CC];
+    }
+}

@@ -1,0 +1,48 @@
+@layer components {
+    .yScrollbar {
+        overflow: auto;
+    }
+
+    .yScrollbar::-webkit-scrollbar {
+        width: 4px;
+        height: 4px;
+        transition: all 1s linear;
+    }
+
+    .yScrollbar::-webkit-scrollbar-track {
+        background: transparent;
+    }
+
+    .yScrollbar::-webkit-scrollbar-thumb {
+        background-color: rgba(102, 180, 204, 0.5);
+        border-radius: 5px;
+    }
+
+    .yScrollbar::-webkit-scrollbar-corner {
+        background: transparent;
+    }
+
+    .xScrollbar {
+        overflow-x: auto;
+        overflow-y: hidden;
+        white-space: nowrap;
+    }
+
+    .xScrollbar::-webkit-scrollbar {
+        height: 6px;
+    }
+
+    .xScrollbar::-webkit-scrollbar-track {
+        background: transparent;
+    }
+
+    .xScrollbar::-webkit-scrollbar-thumb {
+        background-color: rgba(102, 180, 204, 0.7);
+        border-radius: 5px;
+    }
+
+    .xScrollbar::-webkit-scrollbar-corner {
+        background: transparent;
+    }
+
+}

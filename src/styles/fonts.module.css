@@ -1,0 +1,43 @@
+@font-face {
+    font-family: "Sohne";
+    src: url("/src/assets/fonts/Sohne-Fett.ttf") format("truetype");
+    font-weight: 800;
+    font-style: normal;
+    font-display: swap;
+}
+
+@font-face {
+    font-family: "Sohne";
+    src: url("/src/assets/fonts/Sohne-Dreiviertelfett.ttf") format("truetype");
+    font-weight: 700;
+    font-style: normal;
+    font-display: swap;
+}
+
+@font-face {
+    font-family: "Sohne";
+    src: url("/src/assets/fonts/Sohne-Kraftig.ttf") format("truetype");
+    font-weight: 500;
+    font-style: normal;
+    font-display: swap;
+}
+
+@font-face {
+    font-family: "Sohne";
+    src: url("/src/assets/fonts/Sohne-Buch.ttf") format("truetype");
+    font-weight: 400;
+    font-style: normal;
+    font-display: swap;
+}
+
+@font-face {
+    font-family: "Sohne";
+    src: url("/src/assets/fonts/Sohne-Leicht.ttf") format("truetype");
+    font-weight: 300;
+    font-style: normal;
+    font-display: swap;
+}
+
+body {
+    font-family: "Sohne", sans-serif;
+}
